@@ -1,0 +1,142 @@
+# `wrap_Break_08061bfc`
+
+| | |
+|---|---|
+| Module | [`Process9`](../../processes/Process9.md) |
+| Address | `08061bfc` |
+| Size | `0xa` bytes |
+| Kind | wrapper (single call) |
+| Source | [`08061bfc_wrap_Break_08061bfc.c`](../../../src/Process9/c/08061bfc_wrap_Break_08061bfc.c) |
+
+## Signature
+
+```c
+void wrap_Break_08061bfc(void);
+```
+
+## Callers
+
+- `0803f480 FUN_0803f480`
+- `080570ce FUN_080570ce`
+- `0805b8f4 FUN_0805b8f4`
+- `0805b96c FUN_0805b96c`
+- `0808771c FUN_0808771c`
+- `08029200 ref_shared2_0000`
+- `0803f66e FUN_0803f66e`
+- `08077f3e FUN_08077f3e`
+- `08055c14 FUN_08055c14`
+- `0803ae10 wrap_Break_0803ae10`
+- `08056cd0 FUN_08056cd0`
+- `0803de08 FUN_0803de08`
+- `0805cc62 FUN_0805cc62`
+- `08069f58 FUN_08069f58`
+- `08056734 FUN_08056734`
+- `0803d504 FUN_0803d504`
+- `0803dd78 wrap_Break_0803dd78`
+- `080666a0 FUN_080666a0`
+- `0802b0e8 FUN_0802b0e8`
+- `0804d028 FUN_0804d028`
+- `0805c4d8 FUN_0805c4d8`
+- `08048d7c FUN_08048d7c`
+- `0805fdf8 FUN_0805fdf8`
+- `0802830c FUN_0802830c`
+- `08029e3c FUN_08029e3c`
+- `08073f7c FUN_08073f7c`
+- `0803ddf4 FUN_0803ddf4`
+- `08078774 FUN_08078774`
+- `08070de2 FUN_08070de2`
+- `080445b0 FUN_080445b0`
+- `0805c1f4 FUN_0805c1f4`
+- `08057720 FUN_08057720`
+- `08029654 FUN_08029654`
+- `08057c14 FUN_08057c14`
+- `0804e1a6 wrap_Break_0804e1a6`
+- `08047c24 FUN_08047c24`
+- `08050df0 FUN_08050df0`
+- `08070d18 FUN_08070d18`
+- `0805c760 FUN_0805c760`
+- `08045740 FUN_08045740`
+- `0804d8d6 FUN_0804d8d6`
+- `080784dc FUN_080784dc`
+- `08028fe6 FUN_08028fe6`
+- `0805a070 FUN_0805a070`
+- `080337c4 FUN_080337c4`
+- `0804dbec FUN_0804dbec`
+- `0806ee40 FUN_0806ee40`
+- `0803d726 FUN_0803d726`
+- `0802c9c4 FUN_0802c9c4`
+- `080593d8 FUN_080593d8`
+- `0804e468 wrap_Break_0804e468`
+- `0802868c FUN_0802868c`
+- `0804ca50 FUN_0804ca50`
+- `08028740 FUN_08028740`
+- `0805b24c FUN_0805b24c`
+- `08059614 FUN_08059614`
+- `0803f6a2 FUN_0803f6a2`
+- `08070bdc FUN_08070bdc`
+- `08048114 FUN_08048114`
+- `08077f7e FUN_08077f7e`
+- `0804c6f8 FUN_0804c6f8`
+- `08045140 FUN_08045140`
+- `0806fdcc FUN_0806fdcc`
+- `08045764 FUN_08045764`
+- `08061b14 wrap_Break_08061b14`
+- `08030998 FUN_08030998`
+- `08081a54 FUN_08081a54`
+- `0805841c FUN_0805841c`
+- `0805a6ac FUN_0805a6ac`
+- `0805aca0 FUN_0805aca0`
+- `08044104 FUN_08044104`
+- `08074738 FUN_08074738`
+- `08028208 FUN_08028208`
+- `0803ab32 FUN_0803ab32`
+- `0802a028 FUN_0802a028`
+- `08028638 FUN_08028638`
+- `0804e2f8 wrap_Break_0804e2f8`
+- `0802c57c FUN_0802c57c`
+- `0804d2bc FUN_0804d2bc`
+- `080298bc FUN_080298bc`
+- `08060774 FUN_08060774`
+- `0807e5bc wrap_Break_0807e5bc`
+- `0803e76c FUN_0803e76c`
+- `0804c6b8 wrap_Break_0804c6b8`
+- `080665e0 FUN_080665e0`
+- `08081a94 FUN_08081a94`
+- `0805f748 FUN_0805f748`
+- `08033ec0 FUN_08033ec0`
+- `080600c8 FUN_080600c8`
+- `08081c00 FUN_08081c00`
+- `08057064 FUN_08057064`
+- `0803ee88 FUN_0803ee88`
+- `0802a018 FUN_0802a018`
+- `08069a48 FUN_08069a48`
+- `08061bf4 thunk_FUN_08061bf4`
+- `08081a34 wrap_Break_08081a34`
+- `0802e53e wrap_Break_0802e53e`
+- `08055f04 FUN_08055f04`
+- `080523d0 FUN_080523d0`
+- `0808df24 FUN_0808df24`
+- `08029d0c FUN_08029d0c`
+- `08081bb2 FUN_08081bb2`
+- `08059e78 FUN_08059e78`
+- `0803dc70 FUN_0803dc70`
+- `0808d844 FUN_0808d844`
+- `0805df3c wrap_Break_0805df3c`
+- `0806f486 FUN_0806f486`
+
+## Callees
+
+- `08028a1c wrap_Break`
+
+## Decompiled body
+
+```c
+void wrap_Break_08061bfc(void)
+
+{
+  wrap_Break();
+  return;
+}
+```
+
+> Addresses and pseudocode are Ghidra observations, not original source.
